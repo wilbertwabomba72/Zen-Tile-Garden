@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zen Tile Garden</title>
+  <meta name="description" content="Zen Tile Garden is a calm tile matching puzzle game set in a peaceful garden. Match tiles, clear layered boards, and relax through handcrafted solo levels.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #34291f;
+      --muted: #6f6253;
+      --leaf: #7f9c68;
+      --cream: #fff6df;
+      --paper: rgba(255, 248, 230, 0.9);
+      --line: rgba(88, 73, 48, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(rgba(255, 247, 225, 0.58), rgba(255, 247, 225, 0.78)),
+        url("GameTemplate/ArtAssets/BackgroundMenuPrimary.png") center / cover fixed;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      min-height: 88vh;
+      display: grid;
+      align-items: center;
+      padding: 72px 0 42px;
+    }
+
+    .hero {
+      max-width: 720px;
+    }
+
+    .app-icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      box-shadow: 0 18px 42px rgba(72, 51, 24, 0.22);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 8vw, 92px);
+      line-height: 0.96;
+      margin: 0 0 20px;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      font-size: clamp(20px, 2.6vw, 30px);
+      line-height: 1.38;
+      color: var(--muted);
+      max-width: 660px;
+      margin: 0 0 32px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .badge {
+      padding: 11px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      font-weight: 700;
+    }
+
+    section {
+      padding: 54px 0;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 48px);
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+
+    .copy {
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.7;
+      max-width: 760px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .feature {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      min-height: 160px;
+    }
+
+    .feature h3 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .screenshots img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 14px 34px rgba(72, 51, 24, 0.18);
+      border: 1px solid var(--line);
+      background: var(--cream);
+    }
+
+    footer {
+      padding: 42px 0 58px;
+      color: var(--muted);
+    }
+
+    a {
+      color: #4d6f3d;
+      font-weight: 700;
+    }
+
+    @media (max-width: 760px) {
+      .features,
+      .screenshots {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <img class="app-icon" src="GameTemplate/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="Zen Tile Garden app icon">
+      <h1>Zen Tile Garden</h1>
+      <p class="lead">A peaceful tile matching puzzle for quiet focus, gentle strategy, and satisfying clears.</p>
+      <div class="badges" aria-label="Game highlights">
+        <span class="badge">Offline Play</span>
+        <span class="badge">50 Levels</span>
+        <span class="badge">Relaxing Audio</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>Match, Clear, Relax</h2>
+        <p class="copy">Zen Tile Garden invites you into a warm garden board filled with wooden tiles, blossoms, tea, lanterns, bamboo, and calm puzzle rhythms. Tap free tiles, collect matching sets of three, and clear each layered layout before the tray fills up.</p>
+        <div class="features">
+          <article class="feature">
+            <h3>Layered Boards</h3>
+            <p>Some tiles sit under others. Read the board, uncover hidden matches, and plan your next move.</p>
+          </article>
+          <article class="feature">
+            <h3>Gentle Challenge</h3>
+            <p>Early levels are light and open, while later puzzles add deeper stacks and tighter decisions.</p>
+          </article>
+          <article class="feature">
+            <h3>Made For Calm</h3>
+            <p>Soft music, crisp tile sounds, garden visuals, and simple controls make each session easy to enjoy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Gameplay Screens</h2>
+        <p class="copy">Every board is designed for quick sessions and satisfying progress, whether you have one minute or a longer break.</p>
+        <div class="screenshots">
+          <img src="AppStoreAssets/screenshots/iPhone_6_5/02-early-level.png" alt="Early level tile matching board">
+          <img src="AppStoreAssets/screenshots/iPhone_6_5/04-frame-puzzle.png" alt="Frame shaped tile puzzle">
+          <img src="AppStoreAssets/screenshots/iPhone_6_5/06-dense-challenge.png" alt="Advanced stacked tile puzzle">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Zen Tile Garden is a single-player puzzle game for iPhone and iPad. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
